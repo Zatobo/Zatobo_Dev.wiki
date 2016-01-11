@@ -2,7 +2,7 @@ Since this is a "Codeless" version of Zatobo it will essentially be a how-to boo
 
 The current workflow is pretty basic.  Anyone can create a user story as an issue for this repo.  The issue will then be edited to add a work list if it doesn't already have one breaking down the story into discrete steps.
 
-A developer assigns themselves to the issue and begins a new .md file in [/Zatobo/Zatobo_Dev/0.0.1/user_stories/ folder.  The .md file should be formatted similar to a book chapter with a description of the user story in plain english as the first paragraph, followed by detailed instructions for completing the user story.
+A developer assigns themselves to the issue and begins a new .md file in [/Zatobo/Zatobo_Dev/0.0.1/user_stories/](http://github.com/Zatobo/Zatobo_Dev/0.0.1/user_stories/) folder.  The .md file should be formatted similar to a book chapter with a description of the user story in plain english as the first paragraph, followed by detailed instructions for completing the user story.
 
 Just check out a couple of already built files to get the idea.
 
