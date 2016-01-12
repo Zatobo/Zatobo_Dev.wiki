@@ -1,4 +1,4 @@
-#Welcome to the Zatobo Devwiki!  
+#Welcome to the Zatobo DevWiki!  
 
 Here you can find information about the development of the latest version of Zatobo as well as general development information.
 
